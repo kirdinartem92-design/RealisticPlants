@@ -125,6 +125,19 @@ public abstract class CropPlantBlockEntity extends BlockEntity {
         }
 
         updateCondition();
+
+        // Structure templates can place a visually mature crop without
+        // persisted flowering/harvest flags. Initialize its first ripe
+        // harvest from the configured flowering stage on the server.
+        BlockState currentPlantState = level.getBlockState(pos);
+        int currentAge = currentPlantState.getValue(getAgeProperty());
+        if (currentAge >= getFloweringStage()
+                && !plantData.isFlowering()
+                && !plantData.isHarvestReady()) {
+            PlantHarvest.startFlowering(plantData);
+            PlantHarvest.produceHarvest(plantData);
+        }
+
         if (plantData.isDead()) {
             return;
         }

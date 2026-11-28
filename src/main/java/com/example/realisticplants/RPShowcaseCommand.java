@@ -124,6 +124,7 @@ public final class RPShowcaseCommand {
                     if (!entrance) {
                         // Start the glass wall directly on top of the floor.
                         level.setBlock(floorPos.above(1), glass, 3);
+                        level.setBlock(floorPos.above(2), glass, 3);
                         level.setBlock(floorPos.above(3), glass, 3);
                         level.setBlock(floorPos.above(5), glass, 3);
                     }
