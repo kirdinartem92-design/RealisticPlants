@@ -1,147 +1,701 @@
 {
   "textures": {
     "particle": "realisticplants:block/zucchini_plant_dry",
-    "plant": "realisticplants:block/zucchini_plant_dry"
+    "stem": "realisticplants:block/zucchini_plant_dry",
+    "leaf": "realisticplants:block/zucchini_plant_dry",
+    "fruit": "realisticplants:block/zucchini_fruit"
   },
   "elements": [
     {
       "from": [
-        5,
+        7.35,
         0,
-        7.5
+        7.35
       ],
       "to": [
-        11,
-        4.48,
-        8.5
+        8.65,
+        2.8,
+        8.65
       ],
       "faces": {
         "north": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "south": {
-          "texture": "#plant"
-        }
-      }
-    },
-    {
-      "from": [
-        7.5,
-        0,
-        5
-      ],
-      "to": [
-        8.5,
-        4.48,
-        11
-      ],
-      "faces": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
         "east": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "west": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         }
       }
     },
     {
       "from": [
-        6,
-        1.28,
-        2
+        7.65,
+        1.82,
+        8
       ],
       "to": [
-        10,
-        1.92,
-        14
+        8.35,
+        2.18,
+        10.9
       ],
       "faces": {
         "north": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "south": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          2,
+          8
+        ],
+        "axis": "y",
+        "angle": 0,
+        "rescale": false
       }
     },
     {
       "from": [
+        2.8000000000000003,
         2,
-        1.28,
-        6
+        5.622
       ],
       "to": [
-        14,
-        1.92,
-        10
-      ],
-      "faces": {
-        "east": {
-          "texture": "#plant"
-        },
-        "west": {
-          "texture": "#plant"
-        }
-      }
-    },
-    {
-      "from": [
-        5.5,
-        1.92,
-        5
-      ],
-      "to": [
-        10.5,
-        2.56,
-        11
+        8.6,
+        2.55,
+        10.378
       ],
       "faces": {
         "north": {
-          "texture": "#plant"
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "south": {
-          "texture": "#plant"
-        }
-      }
-    },
-    {
-      "from": [
-        5,
-        1.92,
-        5.5
-      ],
-      "to": [
-        11,
-        2.56,
-        10.5
-      ],
-      "faces": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
         "east": {
-          "texture": "#plant"
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "west": {
-          "texture": "#plant"
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         }
+      },
+      "rotation": {
+        "origin": [
+          5.7,
+          2.25,
+          8
+        ],
+        "axis": "y",
+        "angle": 0,
+        "rescale": false
       }
     },
     {
       "from": [
-        0,
-        1.568,
-        4
+        7.65,
+        1.82,
+        8
       ],
       "to": [
-        16,
-        2.912,
-        12
+        8.35,
+        2.18,
+        10.9
       ],
       "faces": {
         "north": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         },
         "south": {
-          "texture": "#plant"
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
         }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          2,
+          8
+        ],
+        "axis": "y",
+        "angle": 65,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        4.127977997996391,
+        2,
+        7.706507910184294
+      ],
+      "to": [
+        9.927977997996392,
+        2.55,
+        12.462507910184295
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.027977997996391,
+          2.25,
+          10.084507910184294
+        ],
+        "axis": "y",
+        "angle": 65,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        7.65,
+        1.82,
+        8
+      ],
+      "to": [
+        8.35,
+        2.18,
+        10.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          2,
+          8
+        ],
+        "axis": "y",
+        "angle": 130,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        6.578411502279041,
+        2,
+        7.383902219173649
+      ],
+      "to": [
+        12.378411502279041,
+        2.55,
+        12.13990221917365
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.478411502279041,
+          2.25,
+          9.761902219173649
+        ],
+        "axis": "y",
+        "angle": 130,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        7.65,
+        1.82,
+        8
+      ],
+      "to": [
+        8.35,
+        2.18,
+        10.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#stem",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          2,
+          8
+        ],
+        "axis": "y",
+        "angle": 195,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        7.321629400464856,
+        2,
+        5.026716196264202
+      ],
+      "to": [
+        13.121629400464856,
+        2.55,
+        9.782716196264202
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.221629400464856,
+          2.25,
+          7.404716196264202
+        ],
+        "axis": "y",
+        "angle": 195,
+        "rescale": false
       }
     }
   ]
