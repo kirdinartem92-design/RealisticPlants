@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "realisticplants:block/zucchini_fruit"
+    },
+    "facing=east": {
+      "model": "realisticplants:block/zucchini_fruit",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "realisticplants:block/zucchini_fruit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "realisticplants:block/zucchini_fruit",
+      "y": 270
+    }
+  }
+}

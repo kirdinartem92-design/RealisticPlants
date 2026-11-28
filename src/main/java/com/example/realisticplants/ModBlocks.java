@@ -27,9 +27,14 @@ public class ModBlocks {
                     )
             );
 
-    public static final DeferredBlock<NewCropPlantBlock> ZUCCHINI_PLANT =
+    public static final DeferredBlock<ZucchiniFruitBlock> ZUCCHINI_FRUIT =
+            BLOCKS.registerBlock("zucchini_fruit",
+                    properties -> new ZucchiniFruitBlock(properties.mapColor(MapColor.PLANT)
+                            .strength(0.4f).noOcclusion()));
+
+    public static final DeferredBlock<ZucchiniPlantBlock> ZUCCHINI_PLANT =
             BLOCKS.registerBlock("zucchini_plant",
-                    properties -> new NewCropPlantBlock(properties.mapColor(MapColor.PLANT),
+                    properties -> new ZucchiniPlantBlock(properties.mapColor(MapColor.PLANT),
                             "zucchini", ModItems.ZUCCHINI, ModItems.ZUCCHINI_SEEDS));
 
     public static final DeferredBlock<NewCropPlantBlock> EGGPLANT_PLANT =
