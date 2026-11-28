@@ -37,6 +37,15 @@ public class ZucchiniPlantBlock extends NewCropPlantBlock {
             PlantData data = plant.getPlantData();
             if (!data.isHarvestReady()
                     || world.getBlockState(pos).getValue(AGE) < data.getDefinition().getMaxGrowthStage()) return;
+            // One fruit per bush. A blocked fruit spot is retried on later ticks.
+            for (Direction direction : Direction.Plane.HORIZONTAL) {
+                BlockState nearby = world.getBlockState(pos.relative(direction));
+                if (nearby.is(ModBlocks.ZUCCHINI_FRUIT.get())
+                        && nearby.getValue(ZucchiniFruitBlock.FACING) == direction.getOpposite()) {
+                    return;
+                }
+            }
+
             for (Direction direction : Direction.Plane.HORIZONTAL) {
                 BlockPos fruitPos = pos.relative(direction);
                 if (!world.isEmptyBlock(fruitPos)) continue;
