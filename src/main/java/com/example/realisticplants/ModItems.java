@@ -60,7 +60,8 @@ public class ModItems {
 
     public static final DeferredItem<BlockItem> TOMATO_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.TOMATO_PLANT);
     public static final DeferredItem<BlockItem> CUCUMBER_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CUCUMBER_PLANT);
-    public static final DeferredItem<BlockItem> ZUCCHINI_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ZUCCHINI_PLANT);\n    public static final DeferredItem<BlockItem> ZUCCHINI_FRUIT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ZUCCHINI_FRUIT);
+    public static final DeferredItem<BlockItem> ZUCCHINI_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ZUCCHINI_PLANT);
+    public static final DeferredItem<BlockItem> ZUCCHINI_FRUIT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ZUCCHINI_FRUIT);
     public static final DeferredItem<BlockItem> EGGPLANT_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.EGGPLANT_PLANT);
     public static final DeferredItem<BlockItem> BELL_PEPPER_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.BELL_PEPPER_PLANT);
     public static final DeferredItem<BlockItem> CHILI_PEPPER_PLANT_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.CHILI_PEPPER_PLANT);

@@ -32,7 +32,8 @@ public class ModCreativeTabs {
                         output.accept(ModItems.POTATO_SEEDS.get());
                         output.accept(ModItems.CARROT_SEEDS.get());
                         output.accept(ModItems.BEETROOT_SEEDS.get());
-                        output.accept(ModItems.ZUCCHINI.get());\n                        output.accept(ModItems.ZUCCHINI_FRUIT_ITEM.get());
+                        output.accept(ModItems.ZUCCHINI.get());
+                        output.accept(ModItems.ZUCCHINI_FRUIT_ITEM.get());
                         output.accept(ModItems.EGGPLANT.get());
                         output.accept(ModItems.BELL_PEPPER.get());
                         output.accept(ModItems.CHILI_PEPPER.get());
