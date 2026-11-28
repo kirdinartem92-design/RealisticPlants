@@ -3,9 +3,7 @@ package com.realisticplants;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -59,18 +57,4 @@ public class ZucchiniPlantBlock extends NewCropPlantBlock {
         };
     }
 
-    @Override
-    public void playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
-        if (!level.isClientSide()) {
-            for (Direction direction : Direction.Plane.HORIZONTAL) {
-                BlockPos fruitPos = pos.relative(direction);
-                BlockState fruit = level.getBlockState(fruitPos);
-                if (fruit.is(ModBlocks.ZUCCHINI_FRUIT.get())
-                        && fruit.getValue(ZucchiniFruitBlock.FACING) == direction.getOpposite()) {
-                    level.setBlock(fruitPos, Blocks.AIR.defaultBlockState(), 3);
-                }
-            }
-        }
-        super.playerWillDestroy(level, pos, state, player);
-    }
 }
